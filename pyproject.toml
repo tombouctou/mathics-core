@@ -42,7 +42,7 @@ dependencies = [
 ]
 license = "GPL-3.0-or-later"
 name = "Mathics3"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 readme = "README.rst"
 keywords = ["Mathematica", "Wolfram", "Interpreter", "Shell", "Math", "CAS"]
 maintainers = [
@@ -52,7 +52,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
@@ -99,6 +98,7 @@ gmp2 = [
 mathics = "mathics.__main__:main"
 mathics3 = "mathics.__main__:main"
 mathics3-codeparser-parse = "mathics.mathics3_code_parse:main"
+mathics3-mcp = "mathics.mcp_server:main"
 
 [tool.codespell]
 # Point to your custom ignore file
